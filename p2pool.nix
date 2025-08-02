@@ -16,7 +16,7 @@ in
 
       dataDir = lib.mkOption {
         type = lib.types.str;
-        default = "/var/lib/monero";
+        default = "/var/lib/p2pool";
         description = ''
           The directory where p2pool stores its data files.
         '';
